@@ -1,0 +1,986 @@
+/* =========================================
+   Reset styles
+   =========================================
+   TODO: (TASK 02) RESET/REBOOT/NORMALIZE
+   *****
+   - Remove some default user-agent stylesheet properties values
+
+   Hint: user-agent stylesheet properties default values you need to remove could be
+   - links & buttons appearance/states/actions
+   - multimedia overflow
+   - list disc bullets
+   - box model & spacing
+   - ...etc.
+*/
+
+/* =========================================
+   Framework & Theme properties
+   =========================================
+   TODO: (TASK 03) FRAMEWORK & MOBILE FIRST APPROACH
+   *****
+   - Define customized theme properties with mobile first values
+   - Assign customized values to elements properties
+   - Provide fallbacks for CSS variables for browsers compatibility
+   - Use mobile first approach for layout then modify it using media queries
+   - Design reusable components/widgets/effects
+   - Keep your code clean and organized
+
+   Hint1: the most common theme properties are
+   - breakpoints => different views screen width ranges
+   - colors      => brand/status/text/background colors
+   - typography  => heading/body font familes/sizes/weights
+   - preferences => system-level user settings/preferences
+   - others      => motion, interactivity, layer stacking, ...etc.
+
+   Hint2: the most common components/widgets for framework are
+   - skeleton    => basic visual structure (pre-styles) & preloader
+   - layout      => flow/direcetion, grid & wrapper: container, gallery, slider, ...etc.
+   - text & data => heading, paragraph, text formatter, table, list, card & chart
+   - navigations => navbar, sidebar, offcanvas, tab, playlist, breadcrumb, pagination & social link
+   - overlays    => background layer & popup: ad, modal, dialog, toast, badge, progress, tooltip, ...etc.
+   - media       => image, icon, video/audio player, iframe, canvas, map & document
+   - action      => cursor, state, button/link/CTA, drag/drop, summary & details
+   - inputs      => numeric/string field & selection/picker
+   - others      => odometer, down counter, playground, ...etc.
+*/
+
+
+/* =========================================
+   Basic styles
+   =========================================
+   TODO: (TASK 04) CLEAN ROOT
+   *****
+   - Resize font & spacing for different views
+   - Use mobile first approach for layout properties then modify them using media queries
+
+   Hint1: Set dynamic range for font size clamping in different views
+   Hint2: Use relative units for dynamic spacing & font resizing
+   Hint3: Use vendor prefixes for browsers compatibility [IF NEDDED]
+*/
+
+
+/* =========================================
+   Header & Navigations styles
+   =========================================
+   TODO: (TASK 05) FROSTED GLASS EFFECT
+   *****
+   - Make a `Frosted Glass` effect for the `Sticking` header
+   - Hide main menu and CTA button in mobile views [ONLY]
+   - Use offcanvas with menu icon to toggle menu display
+   - Apply effects on links when states change
+   
+   TODO: (TASK 06) OFFCANVAS
+   *****
+   - Toggle offcanvas by clicking menu button/link
+   - Hide offcanvas and preview the main navbar in larger views
+   
+   TODO: (TASK 07) SMOOTH TRANSITION
+   *****
+   - Implement sliding-to-bottom offcanvas when enabling
+   - Translate offcanvas links inwards on hovering
+   - Apply smooth scrolling for bookmarks/CTAs
+
+   Hint1: `Frosted Glass` effect blurs elements behind the target element
+   Hint2: `Filters` & `Semi-Transparent Backgrounds` are combined to achieve depth in `Frosted Glass` effect
+*/
+
+
+/* =========================================
+   Main content styles
+   =========================================
+   TODO: (TASK 08) HERO
+   *****
+   - Make gradient background for both light & dark themes
+   - Apply dynamic section/elements/text spacing for better design
+   - Design solid/outline responsive CTA button component with hover state transitions
+
+   TODO: (TASK 09) SERVICES
+   *****
+   - Style section heading component (tag, title, sub)
+   - Implement dynamic cards grid for different views
+   - Use suitable icons for each service card
+   - Give lift effect to cards on hover
+   
+   TODO: (TASK 10) ODOMETERS
+   *****
+   - Style digits typography
+   - Implement dynamic odometers grid for different views
+   - Attach `+`/`%` symbol to number according to type
+   - Add odometer rolling effect to statistics numbers
+
+   TODO: (TASK 11) PORTFOLIO
+   *****
+   - Design reusable section heading component
+   - Style portfolio thumbnails using gradient backgrounds & Darken them in dark theme
+   - Design card badge for each work with theme-based background
+   - Implement dynamic cards grid for different views
+   - Give lift effect to cards on hover
+   
+   TODO: (TASK 12) BRANDS
+   *****
+   - Implement brands slider/track
+   - Use suitable icons for each brand
+   - Simulate infinite sliding animations
+   - Make brands logos/names slightly dimmed in dark theme
+   
+   TODO: (TASK 13) CONTACTS
+   *****
+   - Style side-by-side layout for contact info and form
+   - Wrap form to new row in small screen views
+   - Use suitable icons for each platform
+   - Style contacts list (icons, title, details/links)
+   - Highlight social icons while hovering/activiation
+   - Style form component (row, group, input, textarea, placeholders, action buttons, icons)
+   - Lock horizontal text area resizing [allow only vertical resizing]
+   - Style different submission button status with a spining loader
+   - Remove highlighting field effect while focusing in dark theme
+*/
+
+
+/* =========================================
+   Footer section styles
+   =========================================
+   TODO: (TASK 14) COPYRIGHTS
+   *****
+   - Add copyrights symbol & Style organization link
+   - Center text & Wrap it to new line in small views
+*/
+
+
+/* =========================================
+   Floating components styles
+   =========================================
+   TODO: (TASK 15) GO TO TOP
+   *****
+   - Use suitable icon for up direction
+   - Fix circular floating button to bottom right corner
+   - Stack button above all other page components
+   - Give a lift to go-to-top button when hovering
+   
+   TODO: (TASK 16) TOASTS
+   *****
+   - Design toasts container stacking above other page components
+   - Fix stacked toast container to the right edge
+   - Use suitable icon for toast status/closing
+   - Style toast card regarding form response status / function execution result
+   - Enqueue/Dequeue toast with entering/leaving transition
+   
+   Hint: Notification toasts structure implemented by JS for success/error status
+   |
+   |
+   |__ ```HTML
+   |    <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true">
+   |      <div class="toast toast-success toast-visible" role="alert">
+   |        <span class="toast-icon">
+   |          <i class="fa-solid fa-circle-check"></i>
+   |        </span>
+   |        <div class="toast-body">
+   |          <strong class="toast-title">Message Sent!</strong>
+   |          <span class="toast-msg">Thanks for reaching out - we will reply within 24 hours.</span>
+   |        </div>
+   |        <button class="toast-close" aria-label="Dismiss">
+   |          <i class="fa-solid fa-xmark"></i>
+   |        </button>
+   |      </div>
+   |    </div>
+   |   ```
+   |   
+   |   
+   |__ ```HTML
+   |   <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true">
+   |     <div role="alert" class="toast toast-error toast-visible">
+   |       <span class="toast-icon">
+   |         <i class="fa-solid fa-circle-xmark"></i>
+   |       </span>
+   |       <div class="toast-body">
+   |         <strong class="toast-title">Send Failed</strong>
+   |         <span class="toast-msg">Something went wrong. Please try again or email us directly.</span>
+   |       </div>
+   |       <button class="toast-close" aria-label="Dismiss">
+   |         <i class="fa-solid fa-xmark"></i>
+   |       </button>
+   |     </div>
+   |   </div>
+   |   ```
+*/
+
+
+/* =========================================
+   Different views styles
+   =========================================
+   TODO: (TASK 17) RESPONSIVE DESIGN
+   *****
+   - Override properties as the screen gets wider
+   - Display/Hide header elements for larger views
+   - Change grid layout for wider screens
+   - Make side-by-side layout for contact info and form
+   - Wrap email form group beside name form group
+   - Change footer text wrapping to default flow
+   - Show/Hide notification toasts by smooth horizontal entring/leaving transition
+
+   Hint: Design reusable cards grid with variable number of columns
+   |
+   |__ service cards grid layout is
+   |   |__ 1 column for mobiles views
+   |   |__ 2 columns for tablets views
+   |   |__ 4 columns for desktops views
+   |
+   |__ odometers grid layout is
+   |   |__ 1 column for extra small views
+   |   |__ 2 columns for small/medium views
+   |   |__ 4 columns for large/desktops views
+   |
+   |__ portfolio cards grid layout is
+   |   |__ 1 column for mobiles views
+   |   |__ 2 columns for tablets views
+   |   |__ 3 columns for desktops views
+*/
+
+
+/* =========================================
+   Preferences overrides
+   =========================================
+   TODO: (BONUS TASK) BETTER UX
+   *****
+   - Hide decorative/interactive elements when printing
+     - Avoid repeating sticky top header for each page
+     - Show full URLs after links when printing
+     - Remove floats, gradients, shadows, and borders for cleaner print
+     - Avoid printing pages as non-wrapped/broken sections
+
+   - Hide purely decorative elements from screen readers
+     - Icon-only elements are given aria-label attributes for accessibility
+
+   - Respect reduced-motion preference
+     - Pause Animations/translations
+
+   - ...etc.
+
+   - [Important Note]: This stage is bonus and considered as searching-based task
+*/
+
+:root {
+   --page-background-color: #ffffff;
+   --section-background-color: #f4f6fb;
+   --primary-color-tint: #ede9fe;
+   --primary-base-color: #5b21b6;
+   --primary-color-shade: #4c1d95;
+   --main-text-color: #1e1b4b;
+   --alt-text-color: #64748b;
+   --border-color: #e2e8f0;
+   --semi-transparent-background: rgba(255, 255, 255, 0.65);
+   --card-shadow-color: rgba(91, 33, 182, 0.08);
+   --hero-section-gradient: linear-gradient(45deg, #f5f3ff, #ede9fe);
+}
+
+@media (prefers-color-scheme: dark) {
+   :root {
+      --page-background-color: #151515;
+      --section-background-color: #1a1a2e;
+      --primary-color-tint: #d6c9ff;
+      --primary-base-color: #6c63ff;
+      --primary-color-shade: #4d46b6;
+      --main-text-color: #f0f0f0;
+      --alt-text-color: #94a3b8;
+      --border-color: #2a2a3d;
+      --semi-transparent-background: rgba(0, 0, 0, 0.4);
+      --card-shadow-color: rgba(0, 0, 0, 0.35);
+      --hero-section-gradient: linear-gradient(45deg, #0d0d0d, #1a1225);
+   }
+}
+
+body {
+   font-family: 'Plus Jakarta Sans', sans-serif;
+   background-color: var(--page-background-color);
+   color: var(--main-text-color);
+}
+
+code {
+   font-family: 'JetBrains Mono', monospaced;
+}
+
+html {
+   scroll-behavior: smooth;
+}
+
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+h1,
+h2,
+h3 {
+   font-family: 'JetBrains Mono', monospaced;
+}
+
+body>header {
+   padding: 10px 0;
+   position: sticky;
+   top: 0;
+   z-index: 1000;
+   background-color: var(--semi-transparent-background);
+   backdrop-filter: blur(10px);
+}
+
+header .container {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+
+.logo {
+   font-size: 28px;
+   font-weight: 700;
+   color: var(--main-text-color);
+}
+
+.logo span {
+   color: var(--primary-base-color);
+}
+
+.navbar .main-menu {
+   display: flex;
+   list-style: none;
+   gap: 30px;
+}
+
+.navbar .main-menu a {
+   text-decoration: none;
+   color: var(--alt-text-color);
+}
+
+.navbar .main-menu a:hover {
+   color: var(--primary-base-color);
+}
+
+.navbar {
+   display: none;
+}
+
+.cta {
+   display: none;
+}
+
+#menuBtn {
+   display: block;
+}
+
+@media (min-width: 992px) {
+   .navbar {
+      display: block;
+   }
+
+   .navbar .main-menu {
+      display: flex;
+      gap: 20px;
+   }
+
+   .cta {
+      display: inline-block;
+   }
+
+   #menuBtn {
+      display: none;
+   }
+
+   .offcanvas {
+      display: none;
+   }
+}
+
+body>header>.container {
+   flex-wrap: wrap;
+}
+
+ul {
+   list-style: none;
+}
+
+a {
+   text-decoration: none;
+}
+
+.offcanvas {
+   opacity: 0;
+   width: 100%;
+   max-height: 0;
+   transition: 0.3s;
+}
+
+.offcanvas.open {
+   opacity: 1;
+   margin-top: 20px;
+   max-height: 100vh;
+}
+
+.offcanvas li a {
+   display: block;
+   padding-block: 10px;
+   padding-left: 0;
+   transition: padding-left 0.3s;
+}
+
+.offcanvas li+li {
+   border-top: 1px solid var(--border-color);
+}
+
+.offcanvas li a:hover {
+   padding-left: 20px;
+}
+
+@media (min-width: 992px) {
+   .offcanvas {
+      display: none;
+   }
+}
+
+.hero {
+   padding-block: 5rem;
+   background-image: var(--hero-section-gradient);
+}
+
+.section-tag {
+   letter-spacing: 2px;
+   color: var(--primary-base-color);
+   text-transform: uppercase;
+   font-size: 10px;
+   font-weight: 600;
+}
+
+.section-title {
+   color: var(--main-text-color);
+}
+
+.hero-title {
+   font-size: clamp(32px, 4.5vw, 64px);
+   color: var(--main-text-color);
+   font-weight: 600;
+   letter-spacing: 1px;
+   margin-block: 20px;
+}
+
+.section-sub {
+   color: var(--alt-text-color);
+   font-size: clamp(14px, 2vw, 18px);
+}
+
+.hero-sub {
+   font-size: 20px;
+   line-height: 25px;
+   margin-bottom: 20px;
+}
+
+.btn-primary {
+   border: 2px solid var(--primary-base-color);
+   padding: 10px;
+   background-color: var(--primary-base-color);
+   color: white;
+   border-radius: 10px;
+   text-decoration: none;
+   font-weight: bold;
+   transition: 0.3s;
+}
+
+.btn-primary-outline {
+   border: 2px solid var(--primary-base-color);
+   padding: 10px;
+   text-decoration: none;
+   border-radius: 10px;
+   color: var(--primary-base-color);
+   background-color: var(--section-background-color);
+   font-weight: bold;
+}
+
+.btn-primary-outline:hover {
+   background-color: var(--primary-base-color);
+   color: white;
+   transition: 0.3s;
+}
+
+.btn-primary:hover {
+   background-color: var(--primary-color-shade);
+}
+
+.btn-group {
+   display: flex;
+   flex-wrap: wrap;
+   gap: 15px;
+}
+
+.services {
+   width: 100%;
+   padding-block: 5rem;
+   background-color: var(--section-background-color);
+}
+
+.services header {
+   text-align: center;
+   line-height: 30px;
+   margin-bottom: 5rem;
+}
+
+.dynamic-grid {
+   display: grid;
+   grid-template-columns: repeat(4, 1fr);
+   gap: 20px;
+   text-align: center;
+}
+
+@media(max-width:991px) {
+   .dynamic-grid {
+      grid-template-columns: repeat(2, 1fr);
+   }
+}
+
+@media(max-width:575px) {
+   .dynamic-grid {
+      grid-template-columns: 1fr;
+   }
+}
+
+.services .card {
+   background-color: var(--page-background-color);
+   padding: 20px;
+   border-radius: 15px;
+   transition: 0.3s;
+}
+
+.services .card:hover {
+   transform: translateY(-10px);
+   box-shadow: 0 10px 20px rgba(91, 33, 182, 0.08);
+}
+
+.services-icon {
+   display: inline-flex;
+   align-items: center;
+   justify-content: center;
+   width: 60px;
+   height: 60px;
+   background-color: var(--primary-base-color);
+   margin-bottom: 20px;
+}
+
+.service-icon i {
+   font-size: 30px;
+   color: var(--primary-base-color);
+}
+
+.card-title {
+   padding: 10px;
+   color: var(--main-text-color);
+}
+
+.card-sub {
+   font-size: 15px;
+   line-height: 1.6;
+   color: var(--alt-text-color);
+}
+
+.stats {
+   background-color: var(--primary-base-color);
+   padding-block: 5rem;
+}
+
+.stats-item {
+   color: white;
+}
+
+.odometer {
+   font-size: 48px;
+   font-weight: bold;
+   display: flex !important;
+   justify-content: center;
+}
+
+.type {
+   display: block;
+   font-size: 15px;
+}
+
+.odometer::after {
+   margin-left: 4px;
+   font-size: 2.5rem;
+}
+
+.experience-odometer::after,
+.projects-odometer::after,
+.members-odometer::after {
+   content: "+";
+}
+
+.satisfaction-odometer::after {
+   content: "%";
+}
+
+.portfolio {
+   padding-block: 5rem;
+   background-color: var(--section-background-color);
+}
+
+.portfolio header {
+   margin-bottom: 5rem;
+}
+
+.portfolio .section-tag {
+   text-align: center;
+}
+
+.portfolio .section-title {
+   text-align: center;
+   font-size: 30px;
+   word-spacing: 1px;
+   letter-spacing: 2px;
+}
+
+.portfolio .section-sub {
+   text-align: center;
+   padding: 10px;
+}
+
+.portfolio .dynamic-grid {
+   grid-template-columns: repeat(3, 1fr);
+   margin-top: 10px;
+   text-align: left;
+}
+
+@media(max-width: 991px) {
+   .portfolio .dynamic-grid {
+      grid-template-columns: repeat(2, 1fr);
+   }
+}
+
+@media(max-width: 575px) {
+   .portfolio .dynamic-grid {
+      grid-template-columns: 1fr;
+   }
+}
+
+.portfolio .card {
+   background-color: var(--page-background-color);
+   border-radius: 15px;
+   transition: 0.3s;
+}
+
+.card-img {
+   height: 150px;
+   border-radius: 15px 15px 0 0;
+   display: block;
+   width: 100%;
+}
+
+.card-info {
+   padding: 18px;
+}
+
+.card-tag {
+   padding: 5px 10px;
+   margin-bottom: 10px;
+   color: var(--primary-base-color);
+   background-color: var(--primary-color-tint);
+   font-size: 12px;
+   font-weight: bold;
+   border-radius: 8px;
+   text-transform: uppercase;
+   letter-spacing: 1.2px;
+}
+
+.card-info .card-title {
+   font-size: 18px;
+   margin-bottom: 8px;
+   font-weight: 700;
+}
+
+.portfolio .card:hover {
+   transform: translateY(-10px);
+}
+
+.brands {
+   overflow: hidden;
+   width: 100%;
+   background-color: var(--section-background-color);
+   border-block: 1px solid var(--alt-text-color);
+   padding-block: 2rem;
+}
+
+.brands-track {
+   display: flex;
+   gap: 40px;
+}
+
+.sliding-content {
+   display: flex;
+   gap: 40px;
+   animation: scroll 20s linear infinite;
+}
+
+@keyframes scroll {
+   from {
+      transform: translateX(0);
+   }
+
+   to {
+      transform: translateX(calc(-100% - 40px));
+   }
+}
+
+.brand-logo {
+   display: flex;
+   white-space: nowrap;
+   align-items: center;
+   gap: 8px;
+   font-size: 18px;
+   transition: 0.3s;
+   color: #3d3e40;
+}
+
+.brands-track:hover .sliding-content {
+   animation-play-state: paused;
+}
+
+.brand-logo:hover {
+   color: var(--primary-base-color);
+}
+
+.contact .section-tag {
+   text-align: center;
+}
+
+.contact .section-title {
+   text-align: center;
+   font-size: 30px;
+   padding: 10px
+}
+
+.contact .section-sub {
+   text-align: center;
+   padding: 10px;
+   line-height: 1.6;
+}
+
+.contact {
+   padding-block: 5rem;
+   background-color: var(--section-background-color);
+}
+
+.contact-layout {
+   display: grid;
+   grid-template-columns: 1fr 1.2fr;
+   gap: 25px;
+   margin-top: 40px;
+}
+
+@media(max-width: 991px) {
+   .contact-layout {
+      grid-template-columns: 1fr;
+   }
+}
+
+@media(max-width: 575px) {
+   .contact-layout {
+      grid-template-columns: 1fr;
+   }
+}
+
+.contact-info {
+   background-color: var(--page-background-color);
+   padding: 25px;
+   border-radius: 20px;
+}
+
+.contact-details {
+   list-style: none;
+   margin-top: 40px;
+}
+
+.contact-details li {
+   display: flex;
+   margin-bottom: 20px;
+   align-items: flex-start;
+}
+
+.contact-icon {
+   width: 50px;
+   height: 50px;
+   color: var(--primary-base-color);
+   font-size: 25px;
+}
+
+.contact-details b {
+   display: block;
+   margin-bottom: 5px;
+}
+
+.contact-details address {
+   color: var(--alt-text-color);
+}
+
+.contact-details a {
+   text-decoration: none;
+   color: var(--alt-text-color);
+}
+
+.contact-details a:hover {
+   color: var(--primary-base-color);
+}
+
+.contact-details div span {
+   color: var(--alt-text-color);
+}
+
+.contact-socials {
+   display: flex;
+   gap: 20px;
+   padding: 15px;
+   list-style: none;
+}
+
+.contact-socials a {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   width: 50px;
+   height: 50px;
+   border: 1px solid var(--alt-text-color);
+   border-radius: 15px;
+   color: var(--alt-text-color);
+   text-decoration: none;
+   transition: 0.3s;
+}
+
+.contact-socials a:hover {
+   background-color: var(--primary-base-color);
+   color: white;
+}
+
+.contact-form {
+   background-color: var(--page-background-color);
+   padding: 25px;
+   border-radius: 20px;
+}
+
+.form-row {
+   display: flex;
+   gap: 15px;
+}
+
+@media (max-width: 576px) {
+   .form-row {
+      flex-direction: column;
+   }
+}
+
+.form-group {
+   display: flex;
+   flex-direction: column;
+   margin-bottom: 15px;
+   width: 100%;
+   gap: 15px;
+}
+
+.form-group label {
+   font-size: 14px;
+   margin-bottom: 5px;
+}
+
+input,
+textarea {
+   padding: 12px;
+   border-radius: 10px;
+   border: 1px solid var(--border-color);
+   font-size: 14px;
+   outline: none;
+   background-color: var(--section-background-color);
+}
+
+textarea {
+   resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+   border-color: var(--primary-base-color);
+   background-color: white;
+}
+
+.contact-form .btn-primary {
+   margin-top: 10px;
+   width: 100%;
+   padding: 14px;
+   border-radius: 12px;
+   cursor: pointer;
+}
+
+#topBtn {
+   position: fixed;
+   right: 25px;
+   bottom: 25px;
+   z-index: 1000;
+   background-color: var(--primary-base-color);
+   border-radius: 50%;
+   width: 50px;
+   height: 50px;
+   color: white;
+   border: none;
+   cursor: pointer;
+}
+
+#topBtn:hover {
+   box-shadow: 0 10px 20px rgba(91, 33, 182, 0.08);
+}
+
+.footer {
+   text-align: center;
+   padding: 30px;
+   color: var(--alt-text-color);
+}
+
+.footer p {
+   display: flex;
+   justify-content: center;
+   flex-wrap: wrap;
+   gap: 5px;
+}
+
+.footer a {
+   color: var(--primary-base-color);
+   text-decoration: none;
+}
+
+.container {
+   width: 100%;
+   padding-inline: 20px;
+   margin: auto;
+}
+
+@media (min-width: 576px) {
+   .container {
+      padding: 0;
+      max-width: 540px;
+   }
+}
+
+@media (min-width: 768px) {
+   .container {
+      max-width: 720px;
+   }
+}
+
+@media (min-width: 992px) {
+   .container {
+      max-width: 960px;
+   }
+}
+
+@media (min-width: 1200px) {
+   .container {
+      max-width: 1140px;
+   }
+}
+
+@media (min-width: 1400px) {
+   .container {
+      max-width: 1320px;
+   }
+}

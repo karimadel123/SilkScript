@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Engineering Digital Elegance - SilkScript</title>
+<meta name="description" content="SilkScript to choose your programmming path">
+<meta name="keywords" content="web design">
+<meta name="author" content="Karim Adel">
+<meta property="og:title" content="SilkScript"> 
+<meta property="og:description" content="page to choose your program"> 
+<meta property="og:image" content="favicons/social-banner.jpg"> 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Playwrite+NZ+Basic:wght@100..400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+ <link rel="icon" type="image/png" sizes="16x16" href="favicons/icon-16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicons/icon-32.png">
+  <link rel="apple-touch-icon" type="image/png" sizes="180x180" href="favicons/icon-180.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/odometer.js/0.4.8/themes/odometer-theme-minimal.min.css">
+<link rel="stylesheet" href="css/todos.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/odometer.js/0.4.8/themes/odometer-theme-default.min.css">
+
+<!----------------------------------------
+  Metadata
+  ----------------------------------------
+  TODO: (TASK 00) METADATA
+  -----
+  - Use favicons
+  - Get font pair
+  - Link third-party libraries & stylesheets
+  - Ensure webpage is optimized for search engines (SEO) and rich content in social graph (OGP)
+
+  Hint: Search for open graph protocol for more details about rich content in a social graph
+-->
+
+</head>
+<body>
+
+<!----------------------------------------
+  Page structure
+  ----------------------------------------
+  TODO: (TASK 01) RESTRUCTURING
+  -----
+  - KEEP CODE CLEAN
+  - Add accessibility to webpage
+  - Follow `TODO`s and implement requirements
+  - Add class names for reusable components/effects
+  - Restructure the page to add styles [IF NEEDED]
+  - Get suitable icons from third-party libraries used
+
+  Hint: Search for WCAG, AREA, and a11y for more details about accessibility
+-->
+
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+
+      <!-- Logo -->
+      <h1 class="logo">Silk<span>Script</span></h1>
+
+      <!-- Navbar -->
+      <nav class="navbar">
+        <ul class="main-menu">
+          <li><a href="#">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Work</a></li>
+        </ul>
+      </nav>
+
+      <!-- Offcanvas Toggler & CTAs -->
+      <div class="btn-group">
+        <a href="#contact" class="btn-primary cta">Contact Us</a>
+        <button class="btn-primary" id="menuBtn">
+          <!-- TODO: Add bars icon -->
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>   
+      <!-- TODO: Add Offcanvas -->
+      <nav class="offcanvas">
+        <ul class="main-menu">
+          <li><a href="#">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Work</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- Main Content -->
+  <main>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <p class="section-tag hero-tag">Award-Winning Creative Studio</p>
+          <h2 class="section-title hero-title">We Build Digital Experiences That Matter</h2>
+          <p class="section-sub hero-sub">From strategy to launch, we craft brands and digital products that connect and convert.</p>
+          <div class="btn-group hero-actions">
+            <a href="#portfolio" class="btn-primary">See Our Work</a>
+            <a href="#contact" class="btn-primary-outline">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+    <!-- Services -->
+    <section class="services" id="services">
+      <div class="container">
+
+        <!-- Heading -->
+        <header>
+          <div class="section-tag">Our Services</div>
+          <h2 class="section-title">What We Do?</h2>
+          <p class="section-sub">We help businesses build meaningful connections with their audiences.</p>
+        </header>
+
+        <!-- Cards Grid -->
+        <div class="dynamic-grid cards-grid services-grid">
+
+          <div class="card service-card">
+            <span class="card-icon service-icon">
+             <i class="fa-solid fa-palette"></i>
+              <!-- TODO: Add palette icon -->
+            </span>
+            <h3 class="card-title">Brand Identity</h3>
+            <p class="card-sub">Logos, palettes, and guidelines that suit your brand's persona.</p>
+          </div>
+          
+          <div class="card service-card">
+            <span class="card-icon service-icon">
+               <i class="fa-solid fa-code"></i>
+              <!-- TODO: Add code icon -->
+            </span>
+            <h3 class="card-title">Web Development</h3>
+            <p class="card-sub">Performant, accessible, and beautiful websites and web apps.</p>
+          </div>
+          
+          <div class="card service-card">
+            <span class="card-icon service-icon">
+              <i class="fa-solid fa-mobile-screen-button"></i>
+              <!-- TODO: Add mobile icon -->
+            </span>
+            <h3 class="card-title">Mobile Apps</h3>
+            <p class="card-sub">Cross-platform mobile apps that feel native and work everywhere.</p>
+          </div>
+          
+          <div class="card service-card">
+            <span class="card-icon service-icon">
+              <i class="fa-solid fa-chart-line"></i>
+              <!-- TODO: Add chart icon -->
+            </span>
+            <h3 class="card-title">Digital Marketing</h3>
+            <p class="card-sub">SEO, paid ads, and content strategies to grow your audience.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  
+    <!-- Statistics -->
+    <div class="stats">
+      <div class="container">
+        <div class="dynamic-grid stats-grid">
+
+          <div class="stats-item">
+            <!-- TODO: Add plus symbol [think twice! it's not that easy] -->
+            <span class="odometer experience-odometer">12</span>
+            <span class="type">Years of Experience</span>
+          </div>
+          
+          <div class="stats-item">
+            <!-- TODO: Add plus symbol [think twice! it's not that easy] -->
+            <span class="odometer projects-odometer">340</span>
+            <span class="type">Projects Completed</span>
+          </div>
+          
+          <div class="stats-item">
+            <!-- TODO: Add percent symbol [think twice! it's not that easy] -->
+            <span class="odometer satisfaction-odometer">98</span>
+            <span class="type">Client Satisfaction</span>
+          </div>
+          
+          <div class="stats-item">
+            <!-- TODO: Add plus symbol [think twice! it's not that easy] -->
+            <span class="odometer members-odometer">40</span>
+            <span class="type">Team Members</span>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  
+    <!-- Portfolio -->
+    <section class="portfolio" id="portfolio">
+      <div class="container">
+
+        <!-- Heading -->
+        <header>
+          <p class="section-tag">Our Work</p>
+          <h2 class="section-title">Selected Projects</h2>
+          <p class="section-sub">A curated look at some of the brands and digital experiences we've crafted.</p>
+        </header>
+
+        <!-- Cards Grid -->
+        <div class="dynamic-grid cards-grid portfolio-grid">
+
+          <article class="card lift portfolio-card">
+            <!-- TODO: Add gradient background as inline style -->
+             <div class="card-img" style="background: linear-gradient(to bottom right, #c3a6ff, #7b8cff);"></div>
+            <!-- <div class="card-img"></div> -->
+            <div class="card-info">
+              <span class="card-tag">Brand Identity</span>
+              <h3 class="card-title">Luminary Co.</h3>
+              <p class="card-sub">Full brand refresh — logo, colors, and motion guidelines for a luxury fashion startup.</p>
+            </div>
+          </article>
+
+          <article class="card lift portfolio-card">
+            <!-- TODO: Add gradient background as inline style -->
+             <div class="card-img" style="background: linear-gradient(to bottom right, #9bbcff, #5f6fff);"></div>
+            <!-- <div class="card-img"></div> -->
+            <div class="card-info">
+              <span class="card-tag">Web Development</span>
+              <h3 class="card-title">NexaStore</h3>
+              <p class="card-sub">High-performance e-commerce platform with real-time inventory and seamless checkout.</p>
+            </div>
+          </article>
+
+          <article class="card lift portfolio-card">
+            <!-- TODO: Add gradient background as inline style -->
+             <div class="card-img" style="background: linear-gradient(to bottom right, #9fffcf, #3ed598);"></div>
+            <!-- <div class="card-img"></div> -->
+            <div class="card-info">
+              <span class="card-tag">Mobile App</span>
+              <h3 class="card-title">GreenPath</h3>
+              <p class="card-sub">Cross-platform sustainability tracker app — habit streaks, CO<sub>2</sub> savings, and community.</p>
+            </div>
+          </article>
+
+          <article class="card lift portfolio-card">
+            <!-- TODO: Add gradient background as inline style -->
+             <div class="card-img" style="background: linear-gradient(to bottom right, #ffd36e, #ff9f1c);"></div>
+            <!-- <div class="card-img"></div> -->
+            <div class="card-info">
+              <span class="card-tag">Digital Marketing</span>
+              <h3 class="card-title">SunRise Café</h3>
+              <p class="card-sub">Local café that grew 300% in reach through a targeted social content strategy.</p>
+            </div>
+          </article>
+
+          <article class="card lift portfolio-card">
+            <!-- TODO: Add gradient background as inline style -->
+             <div class="card-img" style="background: linear-gradient(to bottom right, #ffb3b3, #ff6b6b);"></div>
+            <div class="card-info">
+              <span class="card-tag">Web Development</span>
+              <h3 class="card-title">HealthHive</h3>
+              <p class="card-sub">Patient-facing healthcare portal with appointment scheduling and telemedicine support.</p>
+            </div>
+          </article>
+
+          <article class="card lift portfolio-card">
+            <!-- TODO: Add gradient background as inline style -->
+            <div class="card-img" style="background: linear-gradient(to bottom right, #b8c6ff, #7f8cff);"></div> 
+            <div class="card-info">
+              <span class="card-tag">Brand Identity</span>
+              <h3 class="card-title">Orbital Studio</h3>
+              <p class="card-sub">Sci-fi inspired brand identity for a creative game development studio.</p>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+  
+    <!-- Brands banner -->
+    <div class="brands" aria-label="Brands we work with">
+      <div class="brands-slider">
+        <div class="brands-track">
+
+          <div class="sliding-content">
+            <!-- Set of brands -->
+            <div class="brand-logo">
+              <i class="fa-brands fa-microsoft"></i>
+              <!-- TODO: Add brand icon --> Microsoft
+            </div>
+            <div class="brand-logo">
+              <i class="fa-brands fa-meta"></i>
+              <!-- TODO: Add brand icon --> Meta
+               
+            </div>
+            <div class="brand-logo">
+              <i class="fa-brands fa-amazon"></i>
+              <!-- TODO: Add brand icon --> Amazon
+            </div>
+            <div class="brand-logo">
+              <i class="fa-brands fa-apple"></i>
+              <!-- TODO: Add brand icon --> Apple
+            </div>
+            <div class="brand-logo">
+              <i class="fa-brands fa-google"></i>
+              <!-- TODO: Add brand icon --> Google
+            </div>
+            <div class="brand-logo">
+              <i class="fa-brands fa-openai"></i>
+              <!-- TODO: Add brand icon --> OpenAI
+            </div>
+            <div class="brand-logo">
+              <i class="fa-brands fa-digital-ocean"></i>
+              <!-- TODO: Add brand icon --> Digital Ocean
+            </div>
+            <div class="brand-logo">
+              <i class="fa-brands fa-airbnb"></i>
+              <!-- TODO: Add brand icon --> Airbnb
+            </div>
+            <div class="brand-logo">
+              <i class="fa-brands fa-free-code-camp"></i>
+              <!-- TODO: Add brand icon --> freeCodeCamp
+            </div>
+            <div class="brand-logo">
+              <i class="fa-brands fa-spotify"></i>
+              <!-- TODO: Add brand icon --> Spotify
+            </div>
+            <div class="brand-logo">
+              <i class="fa-brands fa-playstation"></i>
+              <!-- TODO: Add brand icon --> PlayStation
+            </div>
+          </div>
+          
+          
+          <!-- TODO: Simulate infinite sliding -->
+          <div class="sliding-content">
+            <!-- Set of brands -->
+            <div class="brand-logo">
+              <i class="fa-brands fa-microsoft"></i>
+              <!-- TODO: Add brand icon --> Microsoft
+            </div>
+            <div class="brand-logo">
+              <i class="fa-brands fa-meta"></i>
+              <!-- TODO: Add brand icon --> Meta
+               
+            </div>
+            <div class="brand-logo">
+              <i class="fa-brands fa-amazon"></i>
+              <!-- TODO: Add brand icon --> Amazon
+            </div>
+            <div class="brand-logo">
+              <i class="fa-brands fa-apple"></i>
+              <!-- TODO: Add brand icon --> Apple
+            </div>
+            <div class="brand-logo">
+              <i class="fa-brands fa-google"></i>
+              <!-- TODO: Add brand icon --> Google
+            </div>
+            <div class="brand-logo">
+              <i class="fa-brands fa-openai"></i>
+              <!-- TODO: Add brand icon --> OpenAI
+            </div>
+            <div class="brand-logo">
+              <i class="fa-brands fa-digital-ocean"></i>
+              <!-- TODO: Add brand icon --> Digital Ocean
+            </div>
+            <div class="brand-logo">
+              <i class="fa-brands fa-airbnb"></i>
+              <!-- TODO: Add brand icon --> Airbnb
+            </div>
+            <div class="brand-logo">
+              <i class="fa-brands fa-free-code-camp"></i>
+              <!-- TODO: Add brand icon --> freeCodeCamp
+            </div>
+            <div class="brand-logo">
+              <i class="fa-brands fa-spotify"></i>
+              <!-- TODO: Add brand icon --> Spotify
+            </div>
+            <div class="brand-logo">
+              <i class="fa-brands fa-playstation"></i>
+              <!-- TODO: Add brand icon --> PlayStation
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  
+    <!-- Contact -->
+    <section class="contact" id="contact">
+      <div class="container">
+
+        <!-- Heading -->
+        <header>
+          <p class="section-tag">Get In Touch</p>
+          <h2 class="section-title">Let's Work Together</h2>
+          <p class="section-sub">Have a project in mind? We'd love to hear about it. Send us a message <br>and we'll get back to you within 24 hours.</p>
+        </header>
+
+        <!-- Contact Grid -->          
+        <div class="contact-layout">
+          
+          <!-- Contact info -->
+          <div class="contact-info">
+
+            <h3>Contact Details</h3>
+
+            <!-- Contacts Details -->
+            <ul class="contact-details">
+              
+              <li>
+                <span class="contact-icon">
+                  <i class="fa-solid fa-location-dot"></i>
+                  <!-- TODO: Add location pin icon -->
+                </span>
+                <div>
+                  <b>Address</b>
+                  <address>123 Creative Ave, San Francisco, CA 94107</address>
+                </div>
+              </li>
+              
+              <li>
+                <span class="contact-icon">
+                  <i class="fa-solid fa-phone"></i>
+                  <!-- TODO: Add phone icon -->
+                </span>
+                <div>
+                  <b>Phone</b>
+                  <a href="tel:+14155550100">+1 (415) 555-0100</a>
+                </div>
+              </li>
+              
+              <li>
+                <span class="contact-icon">
+                  <i class="fa-solid fa-envelope"></i>
+                  <!-- TODO: Add envelope icon -->
+                </span>
+                <div>
+                  <b>Email</b>
+                  <a href="mailto:hello@silkscript.dev">hello@silkscript.dev</a>
+                </div>
+              </li>
+              
+              <li>
+                <span class="contact-icon">
+                  <i class="fa-solid fa-clock"></i>
+                  <!-- TODO: Add clock icon -->
+                </span>
+                <div>
+                  <b>Working Hours</b>
+                  <span>Sat - Thu, 9:00 AM - 6:00 PM UTC+2</span>
+                </div>
+              </li>
+
+            </ul>
+
+            <!-- Social Links -->
+            <ul class="contact-socials">
+
+              <li>
+                <a href="#" aria-label="Twitter">
+                  <i class="fa-brands fa-x-twitter"></i>
+                  <!-- TODO: Add platform icon -->
+                </a>
+              </li>
+
+              <li>
+                <a href="#" aria-label="LinkedIn">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                  <!-- TODO: Add platform icon -->
+                </a>
+              </li>
+
+              <li>
+                <a href="#" aria-label="GitHub">
+                  <i class="fa-brands fa-github"></i>
+                  <!-- TODO: Add platform icon -->
+                </a>
+              </li>
+
+              <li>
+                <a href="#" aria-label="Dribbble">
+                  <i class="fa-brands fa-dribbble"></i>
+                  <!-- TODO: Add platform icon -->
+                </a>
+              </li>
+
+            </ul>
+
+          </div>
+  
+          <!-- Contact form -->
+          <form method="post" class="contact-form" id="contactForm" novalidate>
+
+            <div class="form-row">
+
+              <div class="form-group">
+                <label for="contactName">Full Name</label>
+                <input type="text" id="contactName" name="name" placeholder="John Doe" required autocomplete="name">
+              </div>
+
+              <div class="form-group">
+                <label for="contactEmail">Email Address</label>
+                <input type="email" id="contactEmail" name="email" placeholder="john@example.com" required inputmode="email" autocomplete="email">
+              </div>
+
+            </div>
+
+            <div class="form-group">
+              <label for="contactSubject">Subject</label>
+              <input type="text" id="contactSubject" name="subject" placeholder="What's this about?">
+            </div>
+
+            <div class="form-group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" name="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+
+          </form>
+          
+        </div>
+  
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>
+        <span>&copy; 2026 SilkScript.</span>
+        <span>A <a href="https://github.com/monasync" target="_blank" rel="noopener noreferrer">monAsync</a>'s code starter.</span>
+      </p>
+    </div>
+  </footer>
+
+
+  <!-- Go-To-Top Button -->
+  <button id="topBtn" aria-label="Back to top" onclick="window.scrollTo({top:0})">
+    <i class="fa-solid fa-chevron-up"></i>
+    <!-- TODO: Add chevron icon -->
+  </button>
+
+
+  <!-- Notification Toasts Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true">
+    <!-- dynamically implemented by JS -->
+  </div>
+
+
+  <!-- JS third-party libraries & Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/odometer.js/0.4.5/odometer.min.js" integrity="sha512-W/5PVFcV7i2BF+W7oc1dkJk2J7HGEXCYyvPoVVUyM4QT9wJHqRQ60vG5TieVJlaxpqFPPwfGU7aXW+sKk4ufaA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
